@@ -1,0 +1,283 @@
+        @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+ 
+                * {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+ 
+        :root {
+            --cor-principal: #FF0004;
+            --cor-secundaria: #F96851;
+            --cor-fundo: #FFFFF3;
+            --cor-texto: #000000;
+            --cor-texto-secundario: #9B9B9B;
+        }
+ 
+        body {
+            background-color: var(--cor-fundo);
+            font-family: "Inter", sans-serif;
+            min-height: 100vh;
+            display: flex;
+        }
+ 
+
+        aside {
+            width: 200px;
+            height: 716px;
+            background-color: var(--cor-principal);
+            display: flex;
+            flex-direction: column;
+            padding-top: 20px;
+        }
+ 
+        .logo {
+            color: var(--cor-fundo);
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            padding: 0 22px;
+            margin-bottom: 30px;
+            line-height: 1.1;
+        }
+ 
+        aside nav {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            gap: 2px;
+        }
+ 
+        aside nav a {
+            color: var(--cor-fundo);
+            font-weight: 700;
+            font-size: 15px;
+            padding: 13px 22px;
+            transition: background-color 0.2s;
+            display: block;
+            width: 100%;
+        }
+ 
+        aside nav a:hover {
+            background-color: rgba(0,0,0,0.12);
+        }
+ 
+        aside nav a.ativo {
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            border-radius: 0 25px 25px 0;
+            width: calc(100% - 10px);
+            font-weight: 800;
+        }
+ 
+        .perfil-usuario {
+            margin-top: auto;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 18px;
+            width: 100%;
+        
+        }
+ 
+        .perfil-avatar img{
+            height: 50px;
+            border-radius: 50%;
+        }
+        .perfil-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+ 
+        .perfil-info p {
+            color: var(--cor-fundo);
+            font-weight: 700;
+            font-size: 14px;
+        }
+ 
+        .perfil-info span {
+            color: var(--cor-secundaria);
+            font-size: 12px;
+            font-weight: 600;
+        }
+ 
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+ 
+        .area-conteudo {
+            flex: 1;
+            background-color: var(--cor-fundo);
+            padding: 30px 35px;
+            display: flex;
+            flex-direction: column;
+        }
+ 
+        .cabecalho-form {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 28px;
+        }
+ 
+        .cabecalho-form h1 {
+            color: var(--cor-texto);
+            font-size: 26px;
+            font-weight: 800;
+        }
+ 
+        .cabecalho-form p {
+            color: var(--cor-texto-secundario);
+            font-size: 13px;
+            margin-top: 4px;
+        }
+ 
+        .formulario {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            
+        }
+ 
+        .campo {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-right: 500px;
+        }
+ 
+        .campo label {
+            color: var(--cor-texto);
+            font-size: 14px;
+        }
+ 
+        .campo input {
+            background-color: var(--cor-fundo);
+            border: 1px solid var(--cor-texto-secundario);
+            border-radius: 7px;
+            padding: 11px 14px;
+            font-size: 14px;
+            color: var(--cor-texto);
+            font-family: "Inter", sans-serif;
+            transition: border-color 0.3s;
+            outline: none;
+        }
+ 
+        .rodape-form {
+            display: flex;
+            margin-top: 14px;
+            margin-left: 700px;
+        }
+ 
+        .btn {
+            background-color: var(--cor-principal);
+            color: var(--cor-fundo);
+            border-radius: 8px;
+            padding: 13px 38px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: "Inter", sans-serif;
+            border: 2px solid var(--cor-principal);
+            transition: all 0.3s;
+        }
+ 
+        .btn:hover {
+            background-color: transparent;
+            color: var(--cor-principal);
+        }
+ 
+        footer {
+            background-color: var(--cor-principal);
+            padding: 12px 35px;
+            text-align: right;
+        }
+ 
+        footer p {
+            color: var(--cor-fundo);
+            font-size: 16px;
+        }
+ 
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+ 
+            aside {
+                width: 100%;
+                min-height: auto;
+                padding: 12px 15px;
+                align-items: center;
+                gap: 10px;
+            }
+ 
+            .logo {
+                margin-bottom: 0;
+                padding: 0;
+            }
+ 
+            aside nav {
+                width: 100%;
+                gap: 4px;
+            }
+ 
+            aside nav a {
+                padding: 7px 14px;
+                font-size: 12px;
+                width: auto;
+            }
+ 
+            aside nav a.ativo {
+                border-radius: 20px;
+                width: auto;
+            }
+ 
+            .perfil-usuario {
+                margin-top: 0;
+                background: none;
+                padding: 0;
+                width: auto;
+            }
+ 
+            .area-conteudo {
+                padding: 22px 20px;
+            }
+ 
+            footer {
+                text-align: center;
+            }
+        }
+ 
+        @media (max-width: 426px) {
+            .cabecalho-form h1 {
+                font-size: 20px;
+            }
+ 
+            .btn {
+                padding: 11px 26px;
+                font-size: 14px;
+            }
+        }
+ 
+        @media (max-width: 376px) {
+            .rodape-form {
+                flex-direction: column;
+                gap: 12px;
+            }
+        }
